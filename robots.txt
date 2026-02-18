@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brownsvilletreeguys.com/sitemap.xml
